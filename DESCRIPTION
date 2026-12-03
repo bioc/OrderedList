@@ -16,4 +16,4 @@ LazyLoad: yes
 URL: http://compdiag.molgen.mpg.de/software/OrderedList.shtml
 License: GPL (>= 2)
 biocViews: Microarray, DifferentialExpression, MultipleComparison
-vignetteBuilder: knitr
+VignetteBuilder: knitr
